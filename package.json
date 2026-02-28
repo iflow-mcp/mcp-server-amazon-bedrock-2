@@ -1,11 +1,11 @@
 {
-  "name": "@zxkane/mcp-server-amazon-bedrock",
+  "name": "@iflow-mcp/zxkane-mcp-server-amazon-bedrock",
   "version": "0.1.1",
   "description": "Use Amazon Bedrock Nova models to generate image.",
   "author": "Kane Zhu",
   "type": "module",
   "bin": {
-    "mcp-server-amazon-bedrock": "./build/index.js"
+    "iflow-mcp_zxkane-mcp-server-amazon-bedrock": "./build/index.js"
   },
   "files": [
     "build"
